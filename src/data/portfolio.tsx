@@ -84,7 +84,7 @@ export const NAVIGATION_ITEMS: NavigationItem[] = [
  * @description Areas of expertise, from the most to the least central
  */
 export const EXPERTISE: ExpertiseItem[] = [
-    { key: 'web', icon: Globe, tools: ['TypeScript', 'React', 'Node.js'] },
+    { key: 'web', icon: Globe, tools: ['TypeScript', 'React', 'Fastify'] },
     { key: 'devops', icon: Cloud, tools: ['Azure', 'Dokploy', 'Docker'] },
     { key: 'systems', icon: Cpu, tools: ['C', 'C++', 'Python'] },
     { key: 'data', icon: Database, tools: ['PostgreSQL', 'MongoDB', 'Prisma'] },
