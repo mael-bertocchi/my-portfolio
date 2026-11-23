@@ -60,7 +60,7 @@ function HomeHeroSection(): Maybe<JSX.Element> {
                     <div className='bg-gradient-brand absolute -inset-px rounded-[2.5rem] opacity-25 blur-2xl' aria-hidden='true'></div>
                     <div className='bg-gradient-brand relative rounded-[2.5rem] p-px'>
                         <div className='overflow-hidden rounded-[calc(2.5rem-1px)] bg-zinc-100'>
-                            <img src='/profile.png' alt='Maël Bertocchi' className='aspect-[4/5] w-full object-cover' />
+                            <img src='/profile.webp' alt='Maël Bertocchi' width={900} height={954} fetchPriority='high' className='aspect-[4/5] w-full object-cover' />
                         </div>
                     </div>
                 </div>
