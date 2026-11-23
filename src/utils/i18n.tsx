@@ -2,6 +2,7 @@ import type { Maybe } from '@/models';
 import en from '@locales/en.json';
 import fr from '@locales/fr.json';
 import i18n from 'i18next';
+import { useEffect } from 'react';
 import { initReactI18next } from 'react-i18next';
 
 /**
@@ -69,12 +70,28 @@ export function storeLanguage(language: Language): void {
 
 /**
  * @function syncDocumentLanguage
- * @description Keeps the lang attribute of the document in sync with the active language, for accessibility and SEO
+ * @description Keeps the lang attribute and the meta description of the document in sync with the active language, for accessibility and SEO. It reads the resources directly, as the translation function may not be ready yet at startup.
  *
  * @param {string} language The active language
  */
 function syncDocumentLanguage(language: string): void {
+    if (!isLanguage(language)) {
+        return;
+    }
     document.documentElement.lang = language;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', resources[language].translation.meta.description);
+}
+
+/**
+ * @function useDocumentTitle
+ * @description Sets the title of the browser tab while the calling page is displayed
+ *
+ * @param {string} title The title of the page, already translated
+ */
+export function useDocumentTitle(title: string): void {
+    useEffect((): void => {
+        document.title = title;
+    }, [title]);
 }
 
 /**

@@ -1,3 +1,4 @@
+import { useDocumentTitle } from '@utils/i18n';
 import { translateList } from '@utils/translation';
 import { type JSX } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -23,6 +24,8 @@ const LEGAL_SECTIONS: string[] = [
  */
 function LegalPage(): JSX.Element {
     const { t } = useTranslation();
+
+    useDocumentTitle(t('meta.legal-title'));
 
     return (
         <main className='px-5 pt-36 pb-24 sm:px-8'>

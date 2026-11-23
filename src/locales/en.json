@@ -4,6 +4,12 @@
     "name": "English",
     "toggle": "Switch language"
   },
+  "meta": {
+    "title": "Maël Bertocchi · Software Engineer",
+    "legal-title": "Legal notice · Maël Bertocchi",
+    "not-found-title": "Page not found · Maël Bertocchi",
+    "description": "Maël Bertocchi, software engineer: full-stack web applications, DevOps and cloud, C/C++ and Python programs."
+  },
   "nav": {
     "label": "Main navigation",
     "open-menu": "Open menu",

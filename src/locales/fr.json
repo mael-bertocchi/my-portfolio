@@ -4,6 +4,12 @@
     "name": "Français",
     "toggle": "Changer de langue"
   },
+  "meta": {
+    "title": "Maël Bertocchi · Ingénieur Logiciel",
+    "legal-title": "Mentions légales · Maël Bertocchi",
+    "not-found-title": "Page non trouvée · Maël Bertocchi",
+    "description": "Maël Bertocchi, ingénieur logiciel : applications web full-stack, DevOps et cloud, programmes C/C++ et Python."
+  },
   "nav": {
     "label": "Navigation principale",
     "open-menu": "Ouvrir le menu",

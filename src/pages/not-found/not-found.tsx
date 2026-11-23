@@ -1,3 +1,4 @@
+import { useDocumentTitle } from '@utils/i18n';
 import { ArrowLeft } from 'lucide-react';
 import { type JSX } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -9,6 +10,8 @@ import { Link } from 'react-router';
  */
 function NotFoundPage(): JSX.Element {
     const { t } = useTranslation();
+
+    useDocumentTitle(t('meta.not-found-title'));
 
     return (
         <main className='relative isolate flex min-h-screen items-center justify-center overflow-hidden px-5 py-32 sm:px-8'>
