@@ -21,11 +21,16 @@
     @assets path /assets/*
     header @assets Cache-Control "public, max-age=31536000, immutable"
 
-    # Never cache the application shell
-    @shell path / /index.html
+    # Revalidate everything else, so no page keeps pointing to removed assets
+    @shell not path /assets/*
     header @shell Cache-Control "no-cache"
 
-    # Handle all other requests
+    # Answer a missing asset with a 404 rather than the application shell
+    handle /assets/* {
+        file_server
+    }
+
+    # Serve the application shell for every other route
     handle {
         try_files {path} /index.html
         file_server
