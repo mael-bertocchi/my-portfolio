@@ -1,5 +1,4 @@
 import { EXPERTISE, type ExpertiseItem } from '@/data/portfolio';
-import type { Maybe } from '@/models';
 import SectionHeading from '@components/section-heading';
 import { translateList } from '@utils/translation';
 import { Check } from 'lucide-react';
@@ -10,7 +9,7 @@ import { useTranslation } from 'react-i18next';
  * @function HomeExpertiseSection
  * @description Presents the areas of expertise and the value each one brings, rather than a raw list of tools
  */
-function HomeExpertiseSection(): Maybe<JSX.Element> {
+function HomeExpertiseSection(): JSX.Element {
     const { t } = useTranslation();
 
     return (

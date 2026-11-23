@@ -112,9 +112,6 @@ void i18n.use(initReactI18next).init({
     resources,
     lng: initialLanguage,
     fallbackLng: DEFAULT_LANGUAGE,
-    supportedLngs: ['en', 'fr'],
-    nonExplicitSupportedLngs: true,
-    load: 'languageOnly',
     interpolation: {
         escapeValue: false,
     },

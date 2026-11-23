@@ -1,5 +1,4 @@
 import { SOCIAL_LINKS } from '@/data/portfolio';
-import type { Maybe } from '@/models';
 import { GithubIcon, LinkedinIcon } from '@components/brand-icons';
 import { ArrowRight, Download, Mail } from 'lucide-react';
 import type { JSX } from 'react';
@@ -9,10 +8,10 @@ import { useTranslation } from 'react-i18next';
  * @function HomeHeroSection
  * @description The component is the main hero section of the homepage.
  */
-function HomeHeroSection(): Maybe<JSX.Element> {
+function HomeHeroSection(): JSX.Element {
     const { t, i18n } = useTranslation();
 
-    const cvFileName: string = i18n.language.startsWith('fr') ? 'cv-mael-bertocchi-fr.pdf' : 'cv-mael-bertocchi-en.pdf';
+    const cvFileName: string = i18n.language === 'en' ? 'cv-mael-bertocchi-en.pdf' : 'cv-mael-bertocchi-fr.pdf';
 
     return (
         <section id='hero' className='relative isolate overflow-hidden pt-28 pb-20 sm:pt-40 lg:pb-24'>

@@ -1,4 +1,3 @@
-import type { Maybe } from '@/models';
 import type { JSX } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useLocation } from 'react-router';
@@ -13,7 +12,7 @@ const CURRENT_YEAR = new Date().getFullYear();
  * @function FooterComponent
  * @description Renders the footer of the website, with copyright information and a link to the legal notice page (or back home outside of it)
  */
-function FooterComponent(): Maybe<JSX.Element> {
+function FooterComponent(): JSX.Element {
     const { t } = useTranslation();
     const { pathname } = useLocation();
 

@@ -1,4 +1,3 @@
-import type { Maybe } from '@/models';
 import SectionHeading from '@components/section-heading';
 import { translateList } from '@utils/translation';
 import { BookOpen, Lightbulb, Users, Zap, type LucideIcon } from 'lucide-react';
@@ -29,7 +28,7 @@ const TRAITS: Trait[] = [
  * @function HomeAboutSection
  * @description Contains a brief introduction about myself, highlighting my motivation, team spirit, curiosity, and eagerness to learn.
  */
-function HomeAboutSection(): Maybe<JSX.Element> {
+function HomeAboutSection(): JSX.Element {
     const { t } = useTranslation();
 
     const paragraphs: string[] = translateList(t, 'about.description');

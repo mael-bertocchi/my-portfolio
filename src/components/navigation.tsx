@@ -53,7 +53,7 @@ function getActiveSection(): Maybe<string> {
  * @function NavigationComponent
  * @description Contains the navigation bar of the application, providing links to the sections of the home page and a language toggle
  */
-function NavigationComponent(): Maybe<JSX.Element> {
+function NavigationComponent(): JSX.Element {
     const [isScrolled, setIsScrolled] = useState<boolean>(false);
     const [isMenuOpen, setIsMenuOpen] = useState<boolean>(false);
     const [activeSection, setActiveSection] = useState<Maybe<string>>(null);
@@ -63,8 +63,7 @@ function NavigationComponent(): Maybe<JSX.Element> {
     const { t, i18n } = useTranslation();
     const { pathname } = useLocation();
 
-    const currentLanguage: string = i18n.resolvedLanguage ?? i18n.language;
-    const isEnglish: boolean = currentLanguage.toLowerCase().startsWith('en');
+    const isEnglish: boolean = i18n.language === 'en';
     const isHome: boolean = pathname === '/';
 
     /**
@@ -119,7 +118,7 @@ function NavigationComponent(): Maybe<JSX.Element> {
         return (): void => {
             window.removeEventListener('resize', updateIndicator);
         };
-    }, [activeSection, currentLanguage]);
+    }, [activeSection, i18n.language]);
 
     const isOpaque: boolean = isScrolled || isMenuOpen;
     const indicatorStyle: Perhaps<CSSProperties> = indicator ? { left: indicator.left, width: indicator.width } : undefined;

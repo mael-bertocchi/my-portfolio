@@ -1,5 +1,4 @@
 import { EXPERIENCES, type ExperienceItem } from '@/data/portfolio';
-import type { Maybe } from '@/models';
 import SectionHeading from '@components/section-heading';
 import Tag from '@components/tag';
 import { translateList } from '@utils/translation';
@@ -11,7 +10,7 @@ import { useTranslation } from 'react-i18next';
  * @function HomeExperienceSection
  * @description The component renders a section showcasing the user's professional experience.
  */
-function HomeExperienceSection(): Maybe<JSX.Element> {
+function HomeExperienceSection(): JSX.Element {
     const { t } = useTranslation();
 
     return (

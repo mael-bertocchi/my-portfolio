@@ -1,5 +1,4 @@
 import { EDUCATION, type EducationItem } from '@/data/portfolio';
-import type { Maybe } from '@/models';
 import SectionHeading from '@components/section-heading';
 import { MapPin } from 'lucide-react';
 import type { JSX } from 'react';
@@ -9,7 +8,7 @@ import { useTranslation } from 'react-i18next';
  * @function HomeEducationSection
  * @description The component renders a section showcasing the educational background.
  */
-function HomeEducationSection(): Maybe<JSX.Element> {
+function HomeEducationSection(): JSX.Element {
     const { t } = useTranslation();
 
     return (

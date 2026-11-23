@@ -1,5 +1,4 @@
 import { PROJECTS, type ProjectItem } from '@/data/portfolio';
-import type { Maybe } from '@/models';
 import { GithubIcon } from '@components/brand-icons';
 import SectionHeading from '@components/section-heading';
 import Tag from '@components/tag';
@@ -12,7 +11,7 @@ import { useTranslation } from 'react-i18next';
  * @function HomeProjectSection
  * @description The Projects component renders a section showcasing various projects, including their descriptions.
  */
-function HomeProjectSection(): Maybe<JSX.Element> {
+function HomeProjectSection(): JSX.Element {
     const { t } = useTranslation();
 
     return (

@@ -9,11 +9,9 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
-      '@assets': '/src/assets',
       '@components': '/src/components',
       '@locales': '/src/locales',
       '@pages': '/src/pages',
-      '@styles': '/src/styles',
       '@utils': '/src/utils',
       '@': '/src',
     },

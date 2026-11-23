@@ -1,5 +1,4 @@
 import { SOCIAL_LINKS } from '@/data/portfolio';
-import type { Maybe } from '@/models';
 import { ArrowRight, MapPin, Phone } from 'lucide-react';
 import type { JSX } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -8,7 +7,7 @@ import { useTranslation } from 'react-i18next';
  * @function HomeContactSection
  * @description The HomeContactSection component renders a call to action with the available contact channels.
  */
-function HomeContactSection(): Maybe<JSX.Element> {
+function HomeContactSection(): JSX.Element {
     const { t } = useTranslation();
 
     return (
